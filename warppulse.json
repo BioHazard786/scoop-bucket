@@ -1,26 +1,26 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/BioHazard786/warppulse/releases/download/v1.1.0/warppulse_v1.1.0_Windows-32bit.zip",
+            "url": "https://github.com/BioHazard786/warppulse/releases/download/v1.2.0/warppulse_v1.2.0_Windows-32bit.zip",
             "bin": [
                 "warppulse.exe"
             ],
-            "hash": "8eadbb2923dc9a3ec46458f6b30b46a8285889e1a9367960200b8b7e2d468bed"
+            "hash": "482ddcb77df146c635dbe780722116e084448bdc7d011713a50ecd23f25444b4"
         },
         "64bit": {
-            "url": "https://github.com/BioHazard786/warppulse/releases/download/v1.1.0/warppulse_v1.1.0_Windows-64bit.zip",
+            "url": "https://github.com/BioHazard786/warppulse/releases/download/v1.2.0/warppulse_v1.2.0_Windows-64bit.zip",
             "bin": [
                 "warppulse.exe"
             ],
-            "hash": "f665257b5685c8cfeb237f058102195bb0193f733bd86958077f9f83064d11ef"
+            "hash": "0c1eecfd09d72172df13436e9a942d58356c8e453f9600914a1b87bd6f68f1d7"
         },
         "arm64": {
-            "url": "https://github.com/BioHazard786/warppulse/releases/download/v1.1.0/warppulse_v1.1.0_Windows-ARM64.zip",
+            "url": "https://github.com/BioHazard786/warppulse/releases/download/v1.2.0/warppulse_v1.2.0_Windows-ARM64.zip",
             "bin": [
                 "warppulse.exe"
             ],
-            "hash": "0464ec8a5dfcafae87fbe1dc72809d6b5c30708c5de99514f0aefd76e6c9facd"
+            "hash": "f0b8f5440aad925a7d74b82cc703d2b5677ce9a8b8751261d77b8e523db864d1"
         }
     },
     "homepage": "https://github.com/BioHazard786/warppulse",
