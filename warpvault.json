@@ -1,26 +1,26 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/BioHazard786/warpvault/releases/download/v1.1.0/warpvault_v1.1.0_Windows-32bit.zip",
+            "url": "https://github.com/BioHazard786/warpvault/releases/download/v1.2.0/warpvault_v1.2.0_Windows-32bit.zip",
             "bin": [
                 "warpvault.exe"
             ],
-            "hash": "21ff9fbc311337ce9cbe843c5e3e88372b46aca143afdcaef64d256fa1c3ab83"
+            "hash": "8ba22c2449424974b31d259dc620d0c5c87e8a9d906dde72e28dc603af5416d5"
         },
         "64bit": {
-            "url": "https://github.com/BioHazard786/warpvault/releases/download/v1.1.0/warpvault_v1.1.0_Windows-64bit.zip",
+            "url": "https://github.com/BioHazard786/warpvault/releases/download/v1.2.0/warpvault_v1.2.0_Windows-64bit.zip",
             "bin": [
                 "warpvault.exe"
             ],
-            "hash": "70f05840053fe09ec88a48a3ad3efd2a7c5b84b32f6acfb2d79b09f5f5170472"
+            "hash": "d83187431c2c5ee477b76c6a87bca197d2d6db332a1e564cfb8602cc315b0b51"
         },
         "arm64": {
-            "url": "https://github.com/BioHazard786/warpvault/releases/download/v1.1.0/warpvault_v1.1.0_Windows-ARM64.zip",
+            "url": "https://github.com/BioHazard786/warpvault/releases/download/v1.2.0/warpvault_v1.2.0_Windows-ARM64.zip",
             "bin": [
                 "warpvault.exe"
             ],
-            "hash": "49433640edaa791f69f3361864ce9a14f448aa511cd2842ebc2d9a2721828c80"
+            "hash": "319211e517e3ae802e8a85e9cd53299b0bdd33926893a73f625d376d3b2efcff"
         }
     },
     "homepage": "https://github.com/BioHazard786/warpvault",
